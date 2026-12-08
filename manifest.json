@@ -1,0 +1,29 @@
+{
+  "slug": "meli-margin-guard-buybox-floor",
+  "name": "Meli Margin Guard & BuyBox Floor",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Profitability & Pricing",
+  "pitch_summary": "Automates real-time net margin calculation per SKU by factoring in the R$ 6.00 fixed fee for items under R$ 79, variable commissions (11-19%), and dynamic Mercado Envios freight. It prevents automated repricers from dropping BuyBox prices below your specific tax-adjusted profitability floor.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_sku_net_margin",
+    "sync_freight_cost_table",
+    "update_buybox_price_floor"
+  ],
+  "sample_payload": {
+    "item_id": "MLB349281002",
+    "listing_type": "gold_pro",
+    "current_price": 78.9,
+    "cost_of_goods": 32.5,
+    "tax_regime": "simples_nacional",
+    "shipping_method": "mercado_envios_full",
+    "is_under_threshold": true
+  },
+  "scopes": [
+    "items_read",
+    "items_write",
+    "orders_read",
+    "payments_read"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq8wR3ZT9KifcEbAn9N51E"
+}
